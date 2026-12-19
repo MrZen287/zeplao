@@ -1,0 +1,8 @@
+{
+  "versionCode": 16,
+  "versionName": "1.3.0",
+  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.3.0/ZepLao-1.3.0.apk",
+  "sha256": "f91fb603549b38b54eba9d5683c75551175d851687b8ee7e1265d47c7021cdce",
+  "size": 16250758,
+  "notes": "• Đổi tên chính thức sang ZépLào 1.3.0 kèm icon thông báo bóng thoại II trên thanh trạng thái.\n• Tích hợp Zen Backup (.zenmove mã hóa AES-256-GCM) và cổng Đồng bộ 1 chiều Zen → ZépLào.\n• Hoàn thiện giao diện DeepZalo: Bánh răng Zen + Mèo Ami 2 lớp 120Hz, Cài đặt Zen toàn màn hình, chip Danh bạ gạch chân trượt và cập nhật OTA trực tiếp qua GitHub."
+}
