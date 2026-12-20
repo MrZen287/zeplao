@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "1.7.0",
-  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.7.0/ZepLao-1.7.0.apk",
-  "sha256": "ac3ba2c210c467b0de098f4fa6c0458e4a12dcce0ba58cb310372a5188a3d59b",
-  "size": 17806979,
-  "notes": "### Giao diện Kính lỏng & Cài đặt v2.1\n- [Mới] Động cơ Kính lỏng Liquid Glass 120Hz v2 khúc xạ AGSL thời gian thực trên Header, giọt kính DROP Thanh Tab, Đảo nổi FlatDock, Bong bóng GlassBubble và Thanh soạn thảo (đổi nóng 0ms không cần khởi động lại).\n- [Nâng cấp] Cài đặt Zen v2.1 với dải 3 chủ đề Tiêu chuẩn · Zen Atelier · Kính lỏng, khung xem trước Frost 0..100%, Độ trong ô hội thoại và mở Mời cà phê trực tiếp trên cột phải Fold.\n\n### Cập nhật tự động & Zen Photo Studio v3.1\n- [Mới] Tự động kiểm tra cập nhật mỗi ngày và giao diện thẻ nổi ZenUpdateCardKit mới kèm nút biến hình MorphingInstallButton, lưu APK vào Download/ZepLao và xác thực chữ ký 3 lớp.\n- [Nâng cấp] Zen Photo Studio v3.1: 3 ngòi cọ mực thật 120Hz, kéo tách/gộp bảng Nét & Màu bằng 1 thanh ngang duy nhất (đã vá triệt để lỗi kéo tách/gộp trên Android 15/16), kính lúp hút màu 3.5x, luồng Cắt mới và Dấu giờ trên thanh đầu.\n- [Cải tiến] Mèo béo Ami góc 3/4 (10 biểu cảm), Popup Tab 1 bước khắc chìm ZEN TABS & NOTES + hoàn tác 4.5s, Ghi chú cá nhân/ghim đầu và hẹn giờ nhanh (+15p, +30p, +1 giờ, Tối nay 20:00, Sáng mai 08:00)."
+    "versionCode":  25,
+    "versionName":  "1.8.0",
+    "apkUrl":  "https://github.com/MrZen287/zeplao/releases/download/v1.8.0/ZepLao-1.8.0.apk",
+    "sha256":  "d55c7e817ae489d084e7749348260c505cab661c5b2674d441af801e52455604",
+    "size":  17835651,
+    "notes":  "### Zen Photo Studio V4 \u0026 4 Công cụ mới\n- [Mới] Thiết kế lại toàn diện **Zen Photo Studio V4**: thanh đầu tách 2 cụm kính góc gọn thoáng, thanh trượt cỡ nét dọc kiểu Procreate cố định cạnh trái (kèm Hút màu 3.5x \u0026 bảng 18 màu Studio), cụm công cụ từ tính hít 4 cạnh tự dàn bố cục trên Fold (nhấn giữ 280ms để đổi vị trí nút) và thanh đáy đơn hợp nhất trên điện thoại thanh.\n- [Mới] Bổ sung 4 công cụ phi phá hủy: **Con dấu cao su** (ĐÃ DUYỆT / CẦN SỬA / KHẨN CẤP), **Chữ ký tay 1 chạm** lưu bền vững, **Dấu chìm Watermark** bảo vệ ảnh/CCCD và **Khung nổi** CleanShot / Polaroid.\n\n### Khung chat, Bánh răng nổi \u0026 Cập nhật OTA\n- [Mới] **Thanh kéo trần ô soạn thảo 120Hz** (ComposerResizeHandle): tự xuất hiện từ dòng thứ 5, kéo mượt 1:1 từ 4 dòng tới Toàn màn hình và ghi nhớ tỷ lệ yêu thích.\n- [Nâng cấp] **Khôi phục 2 nút Bánh răng theo phiên**: kéo tự do \u0026 tạm ẩn thùng rác lưu trong RAM theo phiên; khi vuốt ZépLào khỏi Đa nhiệm mở lại, cả 2 bánh răng trên cả Zalo 1 \u0026 Zalo 2 tự động hiện về đúng điểm neo chuẩn.\n- [Nâng cấp] Thiết kế lại thẻ **Kiểm tra cập nhật** trong Cài đặt Zen với nút chính **Kiểm tra cập nhật ngay** nổi bật, tối ưu tan biến hạt Thanos 1 lệnh drawVertices 120Hz, cô lập bộ đệm kính GlassBackdrop và vá lỗi luồng thông báo nền DualAvatarDeck."
 }
