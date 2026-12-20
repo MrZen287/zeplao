@@ -1,8 +1,8 @@
 {
-    "versionCode":  23,
-    "versionName":  "1.6.0",
-    "apkUrl":  "https://github.com/MrZen287/zeplao/releases/download/v1.6.0/ZepLao-1.6.0.apk",
-    "sha256":  "47e902f0eabeb8462b1acc60e968265c136c4ad28377f160459c2fa1d4730fa0",
-    "size":  17684099,
-    "notes":  "• Đồng bộ trọn vẹn giao diện Zalo Zen: cố định Header gọn 1 nút ⋮ mở Popover thả xuống chuẩn Zen, đưa Tìm kiếm xuống giữa Thanh Dock 5 ô, dứt điểm rung kép khi ấn giữ hội thoại.\n• Tối ưu màn gập Fold \u0026 Điện thoại: đồng nhất dải màu Status Bar → Header qua cả 2 cột, bỏ tay nắm và mở khóa kéo mượt liên tục 1:1 (Rail 68dp ↔ 55%), Thanh Tab 3dp gạch chân trượt 10 màu + chip ＋ nội tuyến.\n• Chuyển đổi 2 Zalo thế hệ mới: vuốt trượt vật lý 1:1 ngay trên Avatar, hoạt ảnh lướt không gian Trái ↔ Phải, và Avatar tài khoản bên kia tự ló góc kèm bong bóng đỏ báo tin nhắn mới.\n• Bổ sung Studio 72 Viền Avatar \u0026 Hạt mùa (ấn giữ Avatar), Zen Photo Studio v3 (16 công cụ vẽ 120Hz, DIM, Timemark, Doc Scan), Cài đặt Zen v2 (tìm kiếm không dấu, Preset Tiêu chuẩn / Atelier, Tổng quan nhanh Fold), Mặt cười icn_emoji gốc và Bánh răng 2.0 kèm Spotlight hướng dẫn."
+  "versionCode": 24,
+  "versionName": "1.7.0",
+  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.7.0/ZepLao-1.7.0.apk",
+  "sha256": "ac3ba2c210c467b0de098f4fa6c0458e4a12dcce0ba58cb310372a5188a3d59b",
+  "size": 17806979,
+  "notes": "### Giao diện Kính lỏng & Cài đặt v2.1\n- [Mới] Động cơ Kính lỏng Liquid Glass 120Hz v2 khúc xạ AGSL thời gian thực trên Header, giọt kính DROP Thanh Tab, Đảo nổi FlatDock, Bong bóng GlassBubble và Thanh soạn thảo (đổi nóng 0ms không cần khởi động lại).\n- [Nâng cấp] Cài đặt Zen v2.1 với dải 3 chủ đề Tiêu chuẩn · Zen Atelier · Kính lỏng, khung xem trước Frost 0..100%, Độ trong ô hội thoại và mở Mời cà phê trực tiếp trên cột phải Fold.\n\n### Cập nhật tự động & Zen Photo Studio v3.1\n- [Mới] Tự động kiểm tra cập nhật mỗi ngày và giao diện thẻ nổi ZenUpdateCardKit mới kèm nút biến hình MorphingInstallButton, lưu APK vào Download/ZepLao và xác thực chữ ký 3 lớp.\n- [Nâng cấp] Zen Photo Studio v3.1: 3 ngòi cọ mực thật 120Hz, kéo tách/gộp bảng Nét & Màu bằng 1 thanh ngang duy nhất (đã vá triệt để lỗi kéo tách/gộp trên Android 15/16), kính lúp hút màu 3.5x, luồng Cắt mới và Dấu giờ trên thanh đầu.\n- [Cải tiến] Mèo béo Ami góc 3/4 (10 biểu cảm), Popup Tab 1 bước khắc chìm ZEN TABS & NOTES + hoàn tác 4.5s, Ghi chú cá nhân/ghim đầu và hẹn giờ nhanh (+15p, +30p, +1 giờ, Tối nay 20:00, Sáng mai 08:00)."
 }
