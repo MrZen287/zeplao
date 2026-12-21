@@ -1,8 +1,8 @@
 {
-    "versionCode":  26,
-    "versionName":  "1.9.0",
-    "apkUrl":  "https://github.com/MrZen287/zeplao/releases/download/v1.9.0/ZepLao-1.9.0.apk",
-    "sha256":  "32260acfe2b37fbb478c7ded9ff0cf63d0bcbe9ecf7da2a961686f9c1de9f8b0",
-    "size":  17880707,
-    "notes":  "### Giao diện mới Zen Prism \u0026 Phòng Thiết Kế 5 Tab\n- [Mới] Bổ sung chủ đề thứ 4 **Zen Prism** cùng thẻ minh hoạ **Phòng Thiết Kế Giao Diện · Zen Prism** ngay trong mục Giao diện \u0026 Bố cục — đổi nóng 0ms đồng thời cho cả Zalo 1 lẫn Zalo 2 (:duo1) không cần khởi động lại.\n- [Mới] **8 Thế giới màu + Phổ tự pha 360° chuẩn tương phản WCAG AAA**: tự động đảm bảo chữ \u0026 icon sắc nét Sáng/Tối, chỉnh độ rực, độ ấm bề mặt, độ nét đường viền và 4 chất liệu (Matte / Satin / Luminous / Crisp).\n- [Mới] Tuỳ biến sâu **4 kiểu thanh Dock** (bo góc 12..28dp, chiều cao 48..64dp), **độ cong Avatar liên tục 14%..50%** (Bo vuông / Squircle / Đá cuội / Tròn), **4 kiểu dòng \u0026 3 mật độ danh sách**, **4 hình học \u0026 3 kiểu tô bong bóng chat** và **4 hoạ tiết nền chat**; hỗ trợ mã chia sẻ **ZENPRISM:v1:** tương thích hai chiều với Zalo Zen 2.7.0.0.\n\n### Đa nhiệm Fold Hub, Thanh soạn 2 tầng \u0026 Xúc giác 120Hz\n- [Mới] **Fold Command Hub khi nhấn giữ vách ngăn (0.4s)**: nhảy nhanh giữa **5 cuộc trò chuyện vừa mở**, đổi tỷ lệ cột (Rail 68dp · 38% · 45%), bật chế độ **Khung nổi Floating Stage 18dp** và mở nhanh Prism Studio.\n- [Mới] Động cơ **phản hồi xúc giác chân thật 4 mức** (Tắt / Dịu nhẹ / Chân thật / Sắc nét) và hiệu ứng lún–nảy lò xo **120Hz**; gộp trọn sắp xếp nút thanh soạn 2 tầng, khoá chữ Aa toàn cục và sửa lỗi kéo chuyển tab Kính lỏng."
+  "versionCode": 27,
+  "versionName": "1.9.1",
+  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.9.1/ZepLao-1.9.1.apk",
+  "sha256": "198d63d370f41dd0744a229dfd5619c80beaefaed7dc0fde54a0fb061ab6f6ac",
+  "size": 17876611,
+  "notes": "### ZépLào 1.9.1 · Build 27\n- Sửa lỗi ứng dụng có thể đóng đột ngột khi dán văn bản vào ô soạn. Nút Ảnh và Gửi dùng chung một vị trí khi chuyển trạng thái.\n- Thanh điều hướng dưới cùng có nền phẳng và nhãn dưới biểu tượng. Bỏ tùy chọn kiểu dáng, độ bo và chiều cao thanh điều hướng trong Zen Prism.\n\nĐã kiểm tra khởi động trên MuMu Android 15 và mô phỏng 3.000 lần chuyển trạng thái thanh soạn. Chưa kiểm thử trực tiếp trên Vivo."
 }
