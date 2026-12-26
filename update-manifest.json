@@ -1,8 +1,9 @@
 {
-  "versionCode": 28,
-  "versionName": "1.9.2",
-  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.9.2/ZepLao-1.9.2.apk",
-  "sha256": "9cbdf3c0824354cf7c18ed714de782b19414ed459bc3855c341d8265422f74fa",
-  "size": 18032259,
-  "notes": "### ZépLào 1.9.2 · Build 28\n- Thú cưng đi dạo trên danh sách chat và trong cuộc trò chuyện: 12 con giáp và nhóm Khác, đổi được màu lông, trang phục và cỡ. Mặc định tắt, bật ở Bánh răng → Thú cưng.\n- Dịch tin nhắn bằng Google với 22 ngôn ngữ, dịch từng tin hoặc cả cuộc trò chuyện. Mặc định tắt. Tin được dịch sẽ gửi tới Google.\n- Tuyết Hà My: tuyết rơi phía sau tin nhắn, kèm tên và ký tự tự đặt, chọn trong Studio Avatar.\n- Thêm 258 câu tục ngữ và câu ngắn ở màn hình chờ trên máy gập.\n- Trình sửa ảnh: bàn phím không còn che ô nhập khi sửa dấu giờ và dấu chìm, nhãn nút gọn hơn.\n- Đồng bộ từ Zalo Zen và sao lưu mang theo cài đặt Thú cưng và Dịch.\n\nPhần dịch dựa trên Nezumi-2711/morphe-patches v2.1.0 (GPLv3).\n\nĐã biên dịch và kiểm tra chữ ký, chưa thử trên máy."
+  "versionCode": 29,
+  "versionName": "1.10.0",
+  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.10.0/ZepLao-1.10.0.apk",
+  "sha256": "013121cb8726043690d133a271efea3335a8ddf5ae2daa8891ad5263a98126d2",
+  "size": 18052739,
+  "notes": "### ZépLào 1.10.0 · Build 29\n\n- Thanh ngang có ba mục Tin nhắn, Nova và Tiện ích. Danh bạ, Tìm kiếm, Nhật ký và Cá nhân nằm trong Lối tắt của Tiện ích. Các thiết lập chi tiết nằm trong Tùy chỉnh thêm.\n- Nova hiển thị giờ, ngày, tin chưa đọc, ghi chú và lịch gửi. Trên màn hình rộng có thể chuyển lại đồng hồ và lịch tháng.\n- Chạm avatar chính để chọn tài khoản, chạm avatar nhỏ hoặc vuốt ngang để đổi nhanh. Vuốt xuống để quản lý, giữ để chỉnh avatar.\n- Giữ nút gửi tin văn bản ngắn để hẹn thu hồi sau 10 giây, 30 giây, 1 phút hoặc 5 phút. Cần giữ ứng dụng chạy và có mạng. Nếu tiến trình bị dừng, đổi tài khoản đăng nhập hoặc máy chủ từ chối, tin có thể vẫn còn.\n- Kéo bản đồ và chọn Ghim giữa hoặc tìm địa chỉ qua dịch vụ định vị của thiết bị. Xác nhận vị trí trước khi gửi.\n- Mở rộng vùng chạm hủy trích dẫn và rút ngắn hiệu ứng tan biến khi thu hồi.\n- Kiểm tra cập nhật mỗi ngày khi mở màn hình chính của tài khoản thứ nhất. Dùng kênh thông báo nền yên lặng nếu chưa có lựa chọn trước đó. Android vẫn có thể hiển thị trạng thái dịch vụ.\n\nĐã kiểm tra gói và chữ ký cài đè từ 1.9.2. Chưa chạy thử trên thiết bị.\r\n\nSHA-256 · 013121cb8726043690d133a271efea3335a8ddf5ae2daa8891ad5263a98126d2",
+  "releasePageUrl": "https://github.com/MrZen287/zeplao/releases/tag/v1.10.0"
 }
