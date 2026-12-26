@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "1.9.1",
-  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.9.1/ZepLao-1.9.1.apk",
-  "sha256": "198d63d370f41dd0744a229dfd5619c80beaefaed7dc0fde54a0fb061ab6f6ac",
-  "size": 17876611,
-  "notes": "### ZépLào 1.9.1 · Build 27\n- Sửa lỗi ứng dụng có thể đóng đột ngột khi dán văn bản vào ô soạn. Nút Ảnh và Gửi dùng chung một vị trí khi chuyển trạng thái.\n- Thanh điều hướng dưới cùng có nền phẳng và nhãn dưới biểu tượng. Bỏ tùy chọn kiểu dáng, độ bo và chiều cao thanh điều hướng trong Zen Prism.\n\nĐã kiểm tra khởi động trên MuMu Android 15 và mô phỏng 3.000 lần chuyển trạng thái thanh soạn. Chưa kiểm thử trực tiếp trên Vivo."
+  "versionCode": 28,
+  "versionName": "1.9.2",
+  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.9.2/ZepLao-1.9.2.apk",
+  "sha256": "9cbdf3c0824354cf7c18ed714de782b19414ed459bc3855c341d8265422f74fa",
+  "size": 18032259,
+  "notes": "### ZépLào 1.9.2 · Build 28\n- Thú cưng đi dạo trên danh sách chat và trong cuộc trò chuyện: 12 con giáp và nhóm Khác, đổi được màu lông, trang phục và cỡ. Mặc định tắt, bật ở Bánh răng → Thú cưng.\n- Dịch tin nhắn bằng Google với 22 ngôn ngữ, dịch từng tin hoặc cả cuộc trò chuyện. Mặc định tắt. Tin được dịch sẽ gửi tới Google.\n- Tuyết Hà My: tuyết rơi phía sau tin nhắn, kèm tên và ký tự tự đặt, chọn trong Studio Avatar.\n- Thêm 258 câu tục ngữ và câu ngắn ở màn hình chờ trên máy gập.\n- Trình sửa ảnh: bàn phím không còn che ô nhập khi sửa dấu giờ và dấu chìm, nhãn nút gọn hơn.\n- Đồng bộ từ Zalo Zen và sao lưu mang theo cài đặt Thú cưng và Dịch.\n\nPhần dịch dựa trên Nezumi-2711/morphe-patches v2.1.0 (GPLv3).\n\nĐã biên dịch và kiểm tra chữ ký, chưa thử trên máy."
 }
