@@ -5,12 +5,26 @@ Kênh phân phối gói cài đặt (.apk) và thông tin cập nhật tự đ�
 ![ZépLào 1.9.0 — Zen Prism Studio](https://raw.githubusercontent.com/MrZen287/zensetting-patches/main/release-media/2.7.0.0/zen-prism-studio-270.jpg)
 
 ## Tải xuống bản mới nhất
-- **Bản phát hành mới nhất (v1.9.2 · build 28)**: [ZepLao-1.9.2.apk](https://github.com/MrZen287/zeplao/releases/latest/download/ZepLao-1.9.2.apk) (17,20 MiB, SHA-256: 9cbdf3c0824354cf7c18ed714de782b19414ed459bc3855c341d8265422f74fa)
+- **Bản phát hành mới nhất (v1.10.0 · build 29)**: [ZepLao-1.10.0.apk](https://github.com/MrZen287/zeplao/releases/latest/download/ZepLao-1.10.0.apk) (17,22 MiB, SHA-256: 013121cb8726043690d133a271efea3335a8ddf5ae2daa8891ad5263a98126d2)
 - **Trang danh sách phiên bản**: [GitHub Releases](https://github.com/MrZen287/zeplao/releases)
 
 ## Hướng dẫn cài đặt và cập nhật
-- **Lần đầu cài đặt** tải và mở ZepLao-1.9.2.apk. Nếu Android báo khác chữ ký, hãy kiểm tra bản đang dùng trước khi gỡ để tránh mất dữ liệu.
+- **Lần đầu cài đặt** tải và mở ZepLao-1.10.0.apk. Nếu Android báo khác chữ ký, hãy kiểm tra bản đang dùng trước khi gỡ để tránh mất dữ liệu.
 - **Các bản cập nhật tiếp theo**: Cài đè trực tiếp hoặc cập nhật tự động 1 chạm ngay trong **ZépLào → Tiện ích của Zen → Cập nhật & Hỗ trợ → Kiểm tra cập nhật ngay** (giữ nguyên toàn bộ 2 tài khoản Zalo đang đăng nhập).
+
+### ZépLào 1.10.0 · Build 29
+
+- Thanh ngang có ba mục Tin nhắn, Nova và Tiện ích. Danh bạ, Tìm kiếm, Nhật ký và Cá nhân nằm trong Lối tắt của Tiện ích. Các thiết lập chi tiết nằm trong Tùy chỉnh thêm.
+- Nova hiển thị giờ, ngày, tin chưa đọc, ghi chú và lịch gửi. Trên màn hình rộng có thể chuyển lại đồng hồ và lịch tháng.
+- Chạm avatar chính để chọn tài khoản, chạm avatar nhỏ hoặc vuốt ngang để đổi nhanh. Vuốt xuống để quản lý, giữ để chỉnh avatar.
+- Giữ nút gửi tin văn bản ngắn để hẹn thu hồi sau 10 giây, 30 giây, 1 phút hoặc 5 phút. Cần giữ ứng dụng chạy và có mạng. Nếu tiến trình bị dừng, đổi tài khoản đăng nhập hoặc máy chủ từ chối, tin có thể vẫn còn.
+- Kéo bản đồ và chọn Ghim giữa hoặc tìm địa chỉ qua dịch vụ định vị của thiết bị. Xác nhận vị trí trước khi gửi.
+- Mở rộng vùng chạm hủy trích dẫn và rút ngắn hiệu ứng tan biến khi thu hồi.
+- Kiểm tra cập nhật mỗi ngày khi mở màn hình chính của tài khoản thứ nhất. Dùng kênh thông báo nền yên lặng nếu chưa có lựa chọn trước đó. Android vẫn có thể hiển thị trạng thái dịch vụ.
+
+Đã kiểm tra gói và chữ ký cài đè từ 1.9.2. Chưa chạy thử trên thiết bị.
+
+SHA-256 · 013121cb8726043690d133a271efea3335a8ddf5ae2daa8891ad5263a98126d2
 
 ### ZépLào 1.9.2 · Build 28
 - Thú cưng đi dạo trên danh sách chat và trong cuộc trò chuyện: 12 con giáp và nhóm Khác, đổi được màu lông, trang phục và cỡ. Mặc định tắt, bật ở Bánh răng → Thú cưng.
