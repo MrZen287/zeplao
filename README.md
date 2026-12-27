@@ -1,18 +1,18 @@
-# ZépLào · Kênh phát hành & Cập nhật OTA chính thức
+# Zalo II · Kênh phát hành & Cập nhật OTA chính thức
 
-Kênh phân phối gói cài đặt (.apk) và thông tin cập nhật tự động (OTA) cho **ZépLào (app.zenduo.client)**.
+Kênh phân phối gói cài đặt (.apk) và thông tin cập nhật tự động (OTA) cho **Zalo II (app.zenduo.client)**.
 
-![ZépLào 1.9.0 — Zen Prism Studio](https://raw.githubusercontent.com/MrZen287/zensetting-patches/main/release-media/2.7.0.0/zen-prism-studio-270.jpg)
+![Zalo II 1.9.0 — Zen Prism Studio](https://raw.githubusercontent.com/MrZen287/zensetting-patches/main/release-media/2.7.0.0/zen-prism-studio-270.jpg)
 
 ## Tải xuống bản mới nhất
-- **Bản phát hành mới nhất (v1.10.1 · build 30)**: [ZepLao-1.10.1.apk](https://github.com/MrZen287/zeplao/releases/latest/download/ZepLao-1.10.1.apk) (17,35 MiB, SHA-256: e1de13689b8cee3cf1a62b52834b0557e8e3dce6a04e332d33461ec2a4535477)
+- **Bản phát hành mới nhất (v1.12.0 · build 32)**: [Zalo-II-1.12.0.apk](https://github.com/MrZen287/zeplao/releases/latest/download/Zalo-II-1.12.0.apk) (17,37 MiB, SHA-256: c30859269bfe4b95d26be107dc00883d0d3c1d7bb301dd322a868772f4c48311)
 - **Trang danh sách phiên bản**: [GitHub Releases](https://github.com/MrZen287/zeplao/releases)
 
 ## Hướng dẫn cài đặt và cập nhật
-- **Lần đầu cài đặt** tải và mở ZepLao-1.10.1.apk. Nếu Android báo khác chữ ký, hãy kiểm tra bản đang dùng trước khi gỡ để tránh mất dữ liệu.
-- **Các bản cập nhật tiếp theo**: Cài đè trực tiếp hoặc cập nhật tự động 1 chạm ngay trong **ZépLào → Tiện ích của Zen → Cập nhật & Hỗ trợ → Kiểm tra cập nhật ngay** (giữ nguyên toàn bộ 2 tài khoản Zalo đang đăng nhập).
+- **Lần đầu cài đặt** tải và mở Zalo-II-1.12.0.apk. Nếu Android báo khác chữ ký, hãy kiểm tra bản đang dùng trước khi gỡ để tránh mất dữ liệu.
+- **Các bản cập nhật tiếp theo**: Cài đè trực tiếp hoặc cập nhật tự động 1 chạm ngay trong **Zalo II → Tiện ích của Zen → Cập nhật & Hỗ trợ → Kiểm tra cập nhật ngay** (giữ nguyên toàn bộ 2 tài khoản Zalo đang đăng nhập).
 
-### ZépLào 1.10.1 · Build 30
+### Zalo II 1.10.1 · Build 30
 
 - Đồng bộ sau đăng nhập có giao diện mới cho điện thoại và màn hình gập. Có thể thu nhỏ khi đang nhận tin và thử lại phần còn thiếu.
 - Nova dùng giao diện từ Zen với bảng Hôm nay, danh sách trò chuyện, widget và phòng thiết kế. Vào Tiện ích để bật hoặc tắt Nova.
@@ -21,9 +21,9 @@ Kênh phân phối gói cài đặt (.apk) và thông tin cập nhật tự đ�
 
 Đã cài đè từ 1.10.0 trên Pixel 5 và xác minh gói cài đặt. Chưa kiểm thử giao diện trên thiết bị.
 
-SHA-256 · e1de13689b8cee3cf1a62b52834b0557e8e3dce6a04e332d33461ec2a4535477
+SHA-256 · c30859269bfe4b95d26be107dc00883d0d3c1d7bb301dd322a868772f4c48311
 
-### ZépLào 1.10.0 · Build 29
+### Zalo II 1.10.0 · Build 29
 
 - Thanh ngang có ba mục Tin nhắn, Nova và Tiện ích. Danh bạ, Tìm kiếm, Nhật ký và Cá nhân nằm trong Lối tắt của Tiện ích. Các thiết lập chi tiết nằm trong Tùy chỉnh thêm.
 - Nova hiển thị giờ, ngày, tin chưa đọc, ghi chú và lịch gửi. Trên màn hình rộng có thể chuyển lại đồng hồ và lịch tháng.
@@ -37,7 +37,7 @@ SHA-256 · e1de13689b8cee3cf1a62b52834b0557e8e3dce6a04e332d33461ec2a4535477
 
 SHA-256 · 013121cb8726043690d133a271efea3335a8ddf5ae2daa8891ad5263a98126d2
 
-### ZépLào 1.9.2 · Build 28
+### Zalo II 1.9.2 · Build 28
 - Thú cưng đi dạo trên danh sách chat và trong cuộc trò chuyện: 12 con giáp và nhóm Khác, đổi được màu lông, trang phục và cỡ. Mặc định tắt, bật ở Bánh răng → Thú cưng.
 - Dịch tin nhắn bằng Google với 22 ngôn ngữ, dịch từng tin hoặc cả cuộc trò chuyện. Mặc định tắt. Tin được dịch sẽ gửi tới Google.
 - Tuyết Hà My: tuyết rơi phía sau tin nhắn, kèm tên và ký tự tự đặt, chọn trong Studio Avatar.
