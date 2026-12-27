@@ -1,9 +1,9 @@
 {
-  "versionCode": 32,
-  "versionName": "1.12.0",
-  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.12.0/Zalo-II-1.12.0.apk",
-  "sha256": "c30859269bfe4b95d26be107dc00883d0d3c1d7bb301dd322a868772f4c48311",
-  "size": 18217434,
-  "notes": "### Zalo II 1.12.0 · Build 32\n\nZépLào đổi tên thành Zalo II. Bản mới giữ tên gói và chữ ký của bản stable trước.\n\n- Chuyển tài khoản ngay khi chọn hoặc vuốt avatar. Đưa việc lưu trạng thái và tải ảnh đại diện sang nền.\n- Đồng bộ thẻ với Zalo PC theo từng tài khoản. Tab cũ được ẩn và dữ liệu cục bộ vẫn được giữ lại. Thay đổi thẻ PC áp dụng cho cả tài khoản.\n- Điều chỉnh khung chat nổi khi bàn phím mở, cập nhật biểu tượng và giao diện cuộc gọi.\n- Giữ Nova, dock Zalo và bố cục hai cột trên Fold. Trả lời nhanh giữ bản nháp đến khi có xác nhận gửi.\n\nĐã kiểm tra gói APK và chữ ký. Đồng bộ thẻ hai chiều, giao diện cuộc gọi và hiệu năng trên thiết bị chưa được kiểm thử đầy đủ.\n\nSHA-256 · c30859269bfe4b95d26be107dc00883d0d3c1d7bb301dd322a868772f4c48311\r\n",
-  "releasePageUrl": "https://github.com/MrZen287/zeplao/releases/tag/v1.12.0"
+  "versionCode": 33,
+  "versionName": "1.12.1",
+  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.12.1/Zalo-II-1.12.1.apk",
+  "sha256": "24ec42f62c3f0896dc69745dbcd7f9c557576aaa0ed4042d1e691cad93a44889",
+  "size": 18213338,
+  "notes": "### Zalo II 1.12.1 · Build 33\n\n- Sửa lỗi ứng dụng tự đóng khi danh sách hội thoại hiển thị ảnh, sticker hoặc biểu tượng bị lỗi ở bản 1.12.0.\n- Đã cài đè trên Pixel 5, kiểm tra hiển thị 56 biểu tượng và mở màn hình chính ở cả hai tài khoản.\n\nNgười dùng 1.12.0 có thể tải APK bên dưới và cài trực tiếp lên bản cũ. Không cần gỡ ứng dụng.\n\nSHA-256 · 24ec42f62c3f0896dc69745dbcd7f9c557576aaa0ed4042d1e691cad93a44889\r\n",
+  "releasePageUrl": "https://github.com/MrZen287/zeplao/releases/tag/v1.12.1"
 }
