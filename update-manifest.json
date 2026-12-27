@@ -1,9 +1,9 @@
 {
-  "versionCode": 30,
-  "versionName": "1.10.1",
-  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.10.1/ZepLao-1.10.1.apk",
-  "sha256": "e1de13689b8cee3cf1a62b52834b0557e8e3dce6a04e332d33461ec2a4535477",
-  "size": 18187907,
-  "notes": "### ZépLào 1.10.1 · Build 30\n\n- Đồng bộ sau đăng nhập có giao diện mới cho điện thoại và màn hình gập. Có thể thu nhỏ khi đang nhận tin và thử lại phần còn thiếu.\n- Nova dùng giao diện từ Zen với bảng Hôm nay, danh sách trò chuyện, widget và phòng thiết kế. Vào Tiện ích để bật hoặc tắt Nova.\n- Thanh điều hướng trở lại 5 mục. Giữ thao tác đổi nhanh tài khoản bằng avatar.\n- Tìm kiếm trong Nova hiện chỉ đọc nội dung xem trước. Để tìm toàn bộ tin nhắn, dùng mục Tìm kiếm trên thanh điều hướng. Thống kê cuộc gọi và khóa trả lời chưa được hỗ trợ đầy đủ.\n\nĐã cài đè từ 1.10.0 trên Pixel 5 và xác minh gói cài đặt. Chưa kiểm thử giao diện trên thiết bị.\r\n\nSHA-256 · e1de13689b8cee3cf1a62b52834b0557e8e3dce6a04e332d33461ec2a4535477",
-  "releasePageUrl": "https://github.com/MrZen287/zeplao/releases/tag/v1.10.1"
+  "versionCode": 32,
+  "versionName": "1.12.0",
+  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.12.0/Zalo-II-1.12.0.apk",
+  "sha256": "c30859269bfe4b95d26be107dc00883d0d3c1d7bb301dd322a868772f4c48311",
+  "size": 18217434,
+  "notes": "### Zalo II 1.12.0 · Build 32\n\nZépLào đổi tên thành Zalo II. Bản mới giữ tên gói và chữ ký của bản stable trước.\n\n- Chuyển tài khoản ngay khi chọn hoặc vuốt avatar. Đưa việc lưu trạng thái và tải ảnh đại diện sang nền.\n- Đồng bộ thẻ với Zalo PC theo từng tài khoản. Tab cũ được ẩn và dữ liệu cục bộ vẫn được giữ lại. Thay đổi thẻ PC áp dụng cho cả tài khoản.\n- Điều chỉnh khung chat nổi khi bàn phím mở, cập nhật biểu tượng và giao diện cuộc gọi.\n- Giữ Nova, dock Zalo và bố cục hai cột trên Fold. Trả lời nhanh giữ bản nháp đến khi có xác nhận gửi.\n\nĐã kiểm tra gói APK và chữ ký. Đồng bộ thẻ hai chiều, giao diện cuộc gọi và hiệu năng trên thiết bị chưa được kiểm thử đầy đủ.\n\nSHA-256 · c30859269bfe4b95d26be107dc00883d0d3c1d7bb301dd322a868772f4c48311\r\n",
+  "releasePageUrl": "https://github.com/MrZen287/zeplao/releases/tag/v1.12.0"
 }
