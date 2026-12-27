@@ -1,9 +1,9 @@
 {
-  "versionCode": 29,
-  "versionName": "1.10.0",
-  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.10.0/ZepLao-1.10.0.apk",
-  "sha256": "013121cb8726043690d133a271efea3335a8ddf5ae2daa8891ad5263a98126d2",
-  "size": 18052739,
-  "notes": "### ZépLào 1.10.0 · Build 29\n\n- Thanh ngang có ba mục Tin nhắn, Nova và Tiện ích. Danh bạ, Tìm kiếm, Nhật ký và Cá nhân nằm trong Lối tắt của Tiện ích. Các thiết lập chi tiết nằm trong Tùy chỉnh thêm.\n- Nova hiển thị giờ, ngày, tin chưa đọc, ghi chú và lịch gửi. Trên màn hình rộng có thể chuyển lại đồng hồ và lịch tháng.\n- Chạm avatar chính để chọn tài khoản, chạm avatar nhỏ hoặc vuốt ngang để đổi nhanh. Vuốt xuống để quản lý, giữ để chỉnh avatar.\n- Giữ nút gửi tin văn bản ngắn để hẹn thu hồi sau 10 giây, 30 giây, 1 phút hoặc 5 phút. Cần giữ ứng dụng chạy và có mạng. Nếu tiến trình bị dừng, đổi tài khoản đăng nhập hoặc máy chủ từ chối, tin có thể vẫn còn.\n- Kéo bản đồ và chọn Ghim giữa hoặc tìm địa chỉ qua dịch vụ định vị của thiết bị. Xác nhận vị trí trước khi gửi.\n- Mở rộng vùng chạm hủy trích dẫn và rút ngắn hiệu ứng tan biến khi thu hồi.\n- Kiểm tra cập nhật mỗi ngày khi mở màn hình chính của tài khoản thứ nhất. Dùng kênh thông báo nền yên lặng nếu chưa có lựa chọn trước đó. Android vẫn có thể hiển thị trạng thái dịch vụ.\n\nĐã kiểm tra gói và chữ ký cài đè từ 1.9.2. Chưa chạy thử trên thiết bị.\r\n\nSHA-256 · 013121cb8726043690d133a271efea3335a8ddf5ae2daa8891ad5263a98126d2",
-  "releasePageUrl": "https://github.com/MrZen287/zeplao/releases/tag/v1.10.0"
+  "versionCode": 30,
+  "versionName": "1.10.1",
+  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.10.1/ZepLao-1.10.1.apk",
+  "sha256": "e1de13689b8cee3cf1a62b52834b0557e8e3dce6a04e332d33461ec2a4535477",
+  "size": 18187907,
+  "notes": "### ZépLào 1.10.1 · Build 30\n\n- Đồng bộ sau đăng nhập có giao diện mới cho điện thoại và màn hình gập. Có thể thu nhỏ khi đang nhận tin và thử lại phần còn thiếu.\n- Nova dùng giao diện từ Zen với bảng Hôm nay, danh sách trò chuyện, widget và phòng thiết kế. Vào Tiện ích để bật hoặc tắt Nova.\n- Thanh điều hướng trở lại 5 mục. Giữ thao tác đổi nhanh tài khoản bằng avatar.\n- Tìm kiếm trong Nova hiện chỉ đọc nội dung xem trước. Để tìm toàn bộ tin nhắn, dùng mục Tìm kiếm trên thanh điều hướng. Thống kê cuộc gọi và khóa trả lời chưa được hỗ trợ đầy đủ.\n\nĐã cài đè từ 1.10.0 trên Pixel 5 và xác minh gói cài đặt. Chưa kiểm thử giao diện trên thiết bị.\r\n\nSHA-256 · e1de13689b8cee3cf1a62b52834b0557e8e3dce6a04e332d33461ec2a4535477",
+  "releasePageUrl": "https://github.com/MrZen287/zeplao/releases/tag/v1.10.1"
 }
