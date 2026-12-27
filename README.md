@@ -5,12 +5,23 @@ Kênh phân phối gói cài đặt (.apk) và thông tin cập nhật tự đ�
 ![ZépLào 1.9.0 — Zen Prism Studio](https://raw.githubusercontent.com/MrZen287/zensetting-patches/main/release-media/2.7.0.0/zen-prism-studio-270.jpg)
 
 ## Tải xuống bản mới nhất
-- **Bản phát hành mới nhất (v1.10.0 · build 29)**: [ZepLao-1.10.0.apk](https://github.com/MrZen287/zeplao/releases/latest/download/ZepLao-1.10.0.apk) (17,22 MiB, SHA-256: 013121cb8726043690d133a271efea3335a8ddf5ae2daa8891ad5263a98126d2)
+- **Bản phát hành mới nhất (v1.10.1 · build 30)**: [ZepLao-1.10.1.apk](https://github.com/MrZen287/zeplao/releases/latest/download/ZepLao-1.10.1.apk) (17,35 MiB, SHA-256: e1de13689b8cee3cf1a62b52834b0557e8e3dce6a04e332d33461ec2a4535477)
 - **Trang danh sách phiên bản**: [GitHub Releases](https://github.com/MrZen287/zeplao/releases)
 
 ## Hướng dẫn cài đặt và cập nhật
-- **Lần đầu cài đặt** tải và mở ZepLao-1.10.0.apk. Nếu Android báo khác chữ ký, hãy kiểm tra bản đang dùng trước khi gỡ để tránh mất dữ liệu.
+- **Lần đầu cài đặt** tải và mở ZepLao-1.10.1.apk. Nếu Android báo khác chữ ký, hãy kiểm tra bản đang dùng trước khi gỡ để tránh mất dữ liệu.
 - **Các bản cập nhật tiếp theo**: Cài đè trực tiếp hoặc cập nhật tự động 1 chạm ngay trong **ZépLào → Tiện ích của Zen → Cập nhật & Hỗ trợ → Kiểm tra cập nhật ngay** (giữ nguyên toàn bộ 2 tài khoản Zalo đang đăng nhập).
+
+### ZépLào 1.10.1 · Build 30
+
+- Đồng bộ sau đăng nhập có giao diện mới cho điện thoại và màn hình gập. Có thể thu nhỏ khi đang nhận tin và thử lại phần còn thiếu.
+- Nova dùng giao diện từ Zen với bảng Hôm nay, danh sách trò chuyện, widget và phòng thiết kế. Vào Tiện ích để bật hoặc tắt Nova.
+- Thanh điều hướng trở lại 5 mục. Giữ thao tác đổi nhanh tài khoản bằng avatar.
+- Tìm kiếm trong Nova hiện chỉ đọc nội dung xem trước. Để tìm toàn bộ tin nhắn, dùng mục Tìm kiếm trên thanh điều hướng. Thống kê cuộc gọi và khóa trả lời chưa được hỗ trợ đầy đủ.
+
+Đã cài đè từ 1.10.0 trên Pixel 5 và xác minh gói cài đặt. Chưa kiểm thử giao diện trên thiết bị.
+
+SHA-256 · e1de13689b8cee3cf1a62b52834b0557e8e3dce6a04e332d33461ec2a4535477
 
 ### ZépLào 1.10.0 · Build 29
 
