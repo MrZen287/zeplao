@@ -5,11 +5,11 @@ Kênh phân phối gói cài đặt (.apk) và thông tin cập nhật tự đ�
 ![Zalo II 1.9.0 — Zen Prism Studio](https://raw.githubusercontent.com/MrZen287/zensetting-patches/main/release-media/2.7.0.0/zen-prism-studio-270.jpg)
 
 ## Tải xuống bản mới nhất
-- **Bản phát hành mới nhất (v1.12.1 · build 33)**: [Zalo-II-1.12.1.apk](https://github.com/MrZen287/zeplao/releases/latest/download/Zalo-II-1.12.1.apk) (17,37 MiB, SHA-256: 24ec42f62c3f0896dc69745dbcd7f9c557576aaa0ed4042d1e691cad93a44889)
+- **Bản phát hành mới nhất (v1.13.0 · build 34)**: [Zalo-II-1.13.0.apk](https://github.com/MrZen287/zeplao/releases/latest/download/Zalo-II-1.13.0.apk) (17,37 MiB, SHA-256: 7397ddcfea7c84620ab1eb36e64495abd7c88fe3daf6a7331713145e02a2b5e0)
 - **Trang danh sách phiên bản**: [GitHub Releases](https://github.com/MrZen287/zeplao/releases)
 
 ## Hướng dẫn cài đặt và cập nhật
-- **Lần đầu cài đặt** tải và mở Zalo-II-1.12.1.apk. Nếu Android báo khác chữ ký, hãy kiểm tra bản đang dùng trước khi gỡ để tránh mất dữ liệu.
+- **Lần đầu cài đặt** tải và mở Zalo-II-1.13.0.apk. Nếu Android báo khác chữ ký, hãy kiểm tra bản đang dùng trước khi gỡ để tránh mất dữ liệu.
 - **Các bản cập nhật tiếp theo**: Cài đè trực tiếp hoặc cập nhật tự động 1 chạm ngay trong **Zalo II → Tiện ích của Zen → Cập nhật & Hỗ trợ → Kiểm tra cập nhật ngay** (giữ nguyên toàn bộ 2 tài khoản Zalo đang đăng nhập).
 
 ### Zalo II 1.10.1 · Build 30
@@ -21,7 +21,7 @@ Kênh phân phối gói cài đặt (.apk) và thông tin cập nhật tự đ�
 
 Đã cài đè từ 1.10.0 trên Pixel 5 và xác minh gói cài đặt. Chưa kiểm thử giao diện trên thiết bị.
 
-SHA-256 · 24ec42f62c3f0896dc69745dbcd7f9c557576aaa0ed4042d1e691cad93a44889
+SHA-256 · 7397ddcfea7c84620ab1eb36e64495abd7c88fe3daf6a7331713145e02a2b5e0
 
 ### Zalo II 1.10.0 · Build 29
 
