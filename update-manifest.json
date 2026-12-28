@@ -1,9 +1,9 @@
 {
-  "versionCode": 34,
-  "versionName": "1.13.0",
-  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.13.0/Zalo-II-1.13.0.apk",
-  "sha256": "7397ddcfea7c84620ab1eb36e64495abd7c88fe3daf6a7331713145e02a2b5e0",
-  "size": 18213338,
-  "notes": "### Zalo II 1.13.0 · Build 34\n\n- Tạm ẩn bong bóng chat khi xem hoặc chỉnh sửa ảnh để tránh che nút Sửa và Lưu. Bong bóng hiện lại khi đóng màn hình ảnh.\n- Tối ưu danh sách hội thoại, bộ đếm chưa đọc và thẻ Zalo PC theo từng tài khoản. Giảm xử lý lặp khi cập nhật Nova.\n\nĐã cài đè từ 1.12.1 trên Pixel 5, kiểm tra 56 biểu tượng, mở Studio và kiểm tra ẩn/hiện bằng bong bóng mô phỏng.\n\nSHA-256 · 7397ddcfea7c84620ab1eb36e64495abd7c88fe3daf6a7331713145e02a2b5e0",
-  "releasePageUrl": "https://github.com/MrZen287/zeplao/releases/tag/v1.13.0"
+  "versionCode": 37,
+  "versionName": "1.13.3",
+  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.13.3/Zalo-II-1.13.3.apk",
+  "sha256": "e281842ab758a6297c32b16844c94447be985fce2991e7523e0295a761601943",
+  "size": 18213421,
+  "notes": "## Zalo II 1.13.3\n\n- Chạm ảnh đại diện ở góc trái để chuyển nhanh giữa hai tài khoản. Màn hình tài khoản mới phóng lên từ cạnh dưới. Kéo xuống để mở danh sách tài khoản, nhấn giữ để chỉnh ảnh đại diện.\n- Vuốt trái trên tin gửi hoặc tin nhận để trích dẫn. Vuốt phải ở khoảng trống để quay lại.\n- Trở về giao diện mặc định. Gỡ giao diện Nova, thú cưng và mèo Ami khỏi màn hình trò chuyện và cài đặt. Giữ các tiện ích bánh răng Zen.\n\nCó thể cài đè lên bản stable trước để giữ tài khoản và dữ liệu.\r\n",
+  "releasePageUrl": "https://github.com/MrZen287/zeplao/releases/tag/v1.13.3"
 }
