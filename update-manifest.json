@@ -1,9 +1,9 @@
 {
-  "versionCode": 38,
-  "versionName": "1.13.4",
-  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.13.4/Zalo-II-1.13.4.apk",
-  "sha256": "558ac99924fe51995b10dbd7c29a6dc5a7327094bcf757b52177a0a992b6d86c",
+  "versionCode": 39,
+  "versionName": "1.13.5",
+  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.13.5/Zalo-II-1.13.5.apk",
+  "sha256": "cad83d72bf115efedd58c94a5d432341700f9763baa51e0227240cd1671dfdef",
   "size": 18213421,
-  "notes": "## Zalo II 1.13.4\n\n- Giữ nút mic trên thanh soạn thảo khi nhập văn bản.\n- Căn đáy ảnh đại diện người gửi theo bong bóng tin nhắn, tránh lệch khi có thời gian hoặc biểu cảm bên dưới.\n- Thay mũi tên quay lại bằng ảnh đại diện cá nhân hoặc nhóm trong màn hình trò chuyện. Chạm ảnh để quay lại.\n\nCài đè lên bản stable hiện tại để giữ tài khoản và dữ liệu.\r\n",
-  "releasePageUrl": "https://github.com/MrZen287/zeplao/releases/tag/v1.13.4"
+  "notes": "## Zalo II 1.13.5\n\n- Giảm thao tác vẽ lại bong bóng tin nhắn và các hàng trong danh sách trò chuyện khi cuộn.\n- Giảm xử lý bố cục thanh soạn thảo khi nhập và xoá văn bản.\n- Đọc màu ghi chú ở luồng nền để hạn chế gián đoạn khi mở danh sách trò chuyện.\n\nCó thể cài đè lên bản stable hiện tại để giữ tài khoản và dữ liệu.\r\n",
+  "releasePageUrl": "https://github.com/MrZen287/zeplao/releases/tag/v1.13.5"
 }
