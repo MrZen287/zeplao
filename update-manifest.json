@@ -1,9 +1,9 @@
 {
-  "versionCode": 37,
-  "versionName": "1.13.3",
-  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.13.3/Zalo-II-1.13.3.apk",
-  "sha256": "e281842ab758a6297c32b16844c94447be985fce2991e7523e0295a761601943",
+  "versionCode": 38,
+  "versionName": "1.13.4",
+  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.13.4/Zalo-II-1.13.4.apk",
+  "sha256": "558ac99924fe51995b10dbd7c29a6dc5a7327094bcf757b52177a0a992b6d86c",
   "size": 18213421,
-  "notes": "## Zalo II 1.13.3\n\n- Chạm ảnh đại diện ở góc trái để chuyển nhanh giữa hai tài khoản. Màn hình tài khoản mới phóng lên từ cạnh dưới. Kéo xuống để mở danh sách tài khoản, nhấn giữ để chỉnh ảnh đại diện.\n- Vuốt trái trên tin gửi hoặc tin nhận để trích dẫn. Vuốt phải ở khoảng trống để quay lại.\n- Trở về giao diện mặc định. Gỡ giao diện Nova, thú cưng và mèo Ami khỏi màn hình trò chuyện và cài đặt. Giữ các tiện ích bánh răng Zen.\n\nCó thể cài đè lên bản stable trước để giữ tài khoản và dữ liệu.\r\n",
-  "releasePageUrl": "https://github.com/MrZen287/zeplao/releases/tag/v1.13.3"
+  "notes": "## Zalo II 1.13.4\n\n- Giữ nút mic trên thanh soạn thảo khi nhập văn bản.\n- Căn đáy ảnh đại diện người gửi theo bong bóng tin nhắn, tránh lệch khi có thời gian hoặc biểu cảm bên dưới.\n- Thay mũi tên quay lại bằng ảnh đại diện cá nhân hoặc nhóm trong màn hình trò chuyện. Chạm ảnh để quay lại.\n\nCài đè lên bản stable hiện tại để giữ tài khoản và dữ liệu.\r\n",
+  "releasePageUrl": "https://github.com/MrZen287/zeplao/releases/tag/v1.13.4"
 }
