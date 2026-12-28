@@ -1,9 +1,9 @@
 {
-  "versionCode": 33,
-  "versionName": "1.12.1",
-  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.12.1/Zalo-II-1.12.1.apk",
-  "sha256": "24ec42f62c3f0896dc69745dbcd7f9c557576aaa0ed4042d1e691cad93a44889",
+  "versionCode": 34,
+  "versionName": "1.13.0",
+  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.13.0/Zalo-II-1.13.0.apk",
+  "sha256": "7397ddcfea7c84620ab1eb36e64495abd7c88fe3daf6a7331713145e02a2b5e0",
   "size": 18213338,
-  "notes": "### Zalo II 1.12.1 · Build 33\n\n- Sửa lỗi ứng dụng tự đóng khi danh sách hội thoại hiển thị ảnh, sticker hoặc biểu tượng bị lỗi ở bản 1.12.0.\n- Đã cài đè trên Pixel 5, kiểm tra hiển thị 56 biểu tượng và mở màn hình chính ở cả hai tài khoản.\n\nNgười dùng 1.12.0 có thể tải APK bên dưới và cài trực tiếp lên bản cũ. Không cần gỡ ứng dụng.\n\nSHA-256 · 24ec42f62c3f0896dc69745dbcd7f9c557576aaa0ed4042d1e691cad93a44889\r\n",
-  "releasePageUrl": "https://github.com/MrZen287/zeplao/releases/tag/v1.12.1"
+  "notes": "### Zalo II 1.13.0 · Build 34\n\n- Tạm ẩn bong bóng chat khi xem hoặc chỉnh sửa ảnh để tránh che nút Sửa và Lưu. Bong bóng hiện lại khi đóng màn hình ảnh.\n- Tối ưu danh sách hội thoại, bộ đếm chưa đọc và thẻ Zalo PC theo từng tài khoản. Giảm xử lý lặp khi cập nhật Nova.\n\nĐã cài đè từ 1.12.1 trên Pixel 5, kiểm tra 56 biểu tượng, mở Studio và kiểm tra ẩn/hiện bằng bong bóng mô phỏng.\n\nSHA-256 · 7397ddcfea7c84620ab1eb36e64495abd7c88fe3daf6a7331713145e02a2b5e0",
+  "releasePageUrl": "https://github.com/MrZen287/zeplao/releases/tag/v1.13.0"
 }
