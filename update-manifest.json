@@ -1,9 +1,9 @@
 {
-  "versionCode": 39,
-  "versionName": "1.13.5",
-  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.13.5/Zalo-II-1.13.5.apk",
-  "sha256": "cad83d72bf115efedd58c94a5d432341700f9763baa51e0227240cd1671dfdef",
-  "size": 18213421,
-  "notes": "## Zalo II 1.13.5\n\n- Giảm thao tác vẽ lại bong bóng tin nhắn và các hàng trong danh sách trò chuyện khi cuộn.\n- Giảm xử lý bố cục thanh soạn thảo khi nhập và xoá văn bản.\n- Đọc màu ghi chú ở luồng nền để hạn chế gián đoạn khi mở danh sách trò chuyện.\n\nCó thể cài đè lên bản stable hiện tại để giữ tài khoản và dữ liệu.\r\n",
-  "releasePageUrl": "https://github.com/MrZen287/zeplao/releases/tag/v1.13.5"
+  "versionCode": 40,
+  "versionName": "1.13.6",
+  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.13.6/Zalo-II-1.13.6.apk",
+  "sha256": "dcbef65456d111559cba90b394c88fb33eb83fdefc25529c3c4607183150e5a3",
+  "size": 18237997,
+  "notes": "## Zalo II 1.13.6\n\n- Tối ưu truy vấn danh sách hội thoại và giảm vẽ lại khi cuộn.\n- Sửa vị trí bóng chat và avatar, xử lý ảnh dán khi đổi cuộc trò chuyện.\n- Cải thiện kiểm tra cập nhật và bổ sung LiveFix để nhận bản vá cấu hình có chữ ký mà không cần cài lại APK cho các tùy chỉnh được hỗ trợ.\n\nCài đè bản stable để giữ dữ liệu. Cần cài bản này để nhận các bản vá LiveFix dành cho build 40.",
+  "releasePageUrl": "https://github.com/MrZen287/zeplao/releases/tag/v1.13.6"
 }
