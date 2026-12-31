@@ -1,9 +1,9 @@
 {
-  "versionCode": 42,
-  "versionName": "1.13.8",
-  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.13.8/Zalo-II-1.13.8.apk",
-  "sha256": "6e033632377c6515c11860d807a9541642739bb82a62f24ac1cdc4082f429c00",
-  "size": 18258477,
-  "notes": "## Zalo II 1.13.8\n\n- Cập nhật Nova từ Zen, thêm biệt danh theo tài khoản, xem nhanh tin gần đây và quản lý hoạt động trên trang Hôm nay.\n- Thư viện Nova dùng xác thực sinh trắc học để mở tin đánh dấu trên Android 9 trở lên.\n- Điều chỉnh cột hội thoại trên Fold, giữ dock mặc định của Zalo.\n- Sửa thao tác quay lại, hủy vuốt và chuyển trang liên tiếp.\n\nCài đè bản stable để giữ dữ liệu. Đã kiểm tra gói cài và logic Nova. Chưa kiểm thử giao diện trên thiết bị thực.",
-  "releasePageUrl": "https://github.com/MrZen287/zeplao/releases/tag/v1.13.8"
+  "versionCode": 44,
+  "versionName": "1.13.10",
+  "apkUrl": "https://github.com/MrZen287/zeplao/releases/download/v1.13.10/Zalo-II-1.13.10.apk",
+  "sha256": "6d3f2c79bbe58c556e90808ed44d540e54f9551f88a857c51f57414cbe45a482",
+  "size": 18307629,
+  "notes": "## Zalo II 1.13.10\n\n- Sửa lỗi xuống dòng sớm khi soạn tin. Ô nhập tận dụng khoảng trống khi các nút công cụ ẩn đi và vẫn giữ nút mic.\n- Điều chỉnh cách ngắt dòng trong ô trả lời nhanh Nova.\n- Cập nhật Nova với thẻ Hôm nay, menu giữ avatar, Thẻ Gold và bố cục hai cột trên Fold.\n\nTrên Pixel 5, ô soạn tin khi gõ rộng từ 503 px lên 747 px. Chuỗi thử 32 ký tự vẫn nằm trên một dòng. Có thể cài đè bản stable hiện có.",
+  "releasePageUrl": "https://github.com/MrZen287/zeplao/releases/tag/v1.13.10"
 }
